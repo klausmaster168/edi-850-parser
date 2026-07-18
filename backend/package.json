@@ -1,0 +1,17 @@
+{
+  "name": "edi-850-parser-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EDI 850 Purchase Order parser API (no database; in-memory store)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

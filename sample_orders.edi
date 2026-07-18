@@ -1,0 +1,27 @@
+ISA*00*          *00*          *12*SENDERCO      *12*RECEIVERCO    *260308*1200*U*00401*000000905*0*T*:~
+GS*PO*SENDERCO*RECEIVERCO*20260308*1200*1*X*004010~
+ST*850*0001~
+BEG*00*SA*PO100001**20260301~
+DTM*002*20260312~
+N1*ST*BMW Munich*92*BMW-MUC~
+PO1*1*100*EA*2.50**BP*LBL-ENG-001*VP*VND-LBL-9001~
+PID*F****Engine bay label set - matte finish~
+PO1*2*0*EA*1.20**BP*LBL-DOOR-010*VP*VND-LBL-9010~
+PID*F****Door jamb label - urgent reprint (qty missing)~
+PO1*3*250*EA*0.85**BP*DEC-SAFE-777*VP*VND-DEC-7777~
+PID*F****Safety compliance decal - bilingual~
+CTT*3~
+SE*11*0001~
+
+ST*850*0002~
+BEG*00*SA*PO100002**20260305~
+N1*ST*VW Wolfsburg*92*VW-WOB~
+PO1*1*500*EA*3.10**BP*MS-HVAC-200*VP*VND-MS-2200~
+PID*F****Membrane switch - HVAC panel, revision B~
+PO1*2*200*EA*45.00**BP*PCBA-SENS-010*VP*VND-PCBA-8010~
+PID*F****PCBA sensor board assembly - conformal coat~
+CTT*3~
+SE*10*0002~
+
+GE*1*1~
+IEA*1*000000905~
